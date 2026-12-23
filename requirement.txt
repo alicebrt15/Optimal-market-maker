@@ -1,0 +1,8 @@
+pandas>=2.3
+pyarrow>=21.0
+numpy>=2.3
+scipy>=1.16
+numba>=0.62
+matplotlib>=3.10
+plotly>=6.3
+openpyxl>=3.1

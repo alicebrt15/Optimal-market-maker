@@ -1,0 +1,17 @@
+# Données tick brutes (sous licence) et archives
+ticker=*/
+ticker_US_Equity/
+*.parquet
+*.7z
+*.npz
+_cache/
+
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Éditeur / OS
+.vscode/
+*.code-workspace
+desktop.ini
